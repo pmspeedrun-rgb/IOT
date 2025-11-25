@@ -1,0 +1,50 @@
+[
+    {
+        "id": "reza",
+        "title": "Reza",
+        "date": "Nov 25, 2025",
+        "summary": "This is Reza",
+        "content": "My first Post END",
+        "image": "assets/hero.png"
+    },
+    {
+        "id": "future-of-iot-2025",
+        "title": "The Future of IoT in 2025",
+        "date": "Nov 25, 2025",
+        "summary": "Explore how edge computing and AI are redefining the landscape of connected devices.",
+        "content": "<p>The Internet of Things is evolving rapidly. With the advent of 6G networks and ultra-low latency communication, the barrier between the physical and digital worlds is dissolving.</p><h3>Edge Computing</h3><p>Processing data closer to the source is no longer a luxury; it's a necessity. By 2026, 75% of enterprise data will be processed at the edge.</p><h3>AI Integration</h3><p>IoT devices are getting smarter. Instead of just collecting data, they are now making decisions in real-time, powered by lightweight neural networks running directly on the hardware.</p>",
+        "image": "assets/hero.png"
+    },
+    {
+        "id": "securing-smart-cities",
+        "title": "Securing Smart Cities",
+        "date": "Nov 10, 2025",
+        "summary": "Why cybersecurity is the foundation of modern urban infrastructure.",
+        "content": "<p>As cities become smarter, the attack surface grows. From traffic lights to power grids, every connected node is a potential entry point for cyber threats.</p><h3>Zero Trust Architecture</h3><p>The only way to secure a sprawling network is to trust no one. Every device must authenticate and authorize every request, regardless of its origin.</p>",
+        "image": "assets/security.png"
+    },
+    {
+        "id": "automation-in-agriculture",
+        "title": "Automation in Agriculture",
+        "date": "Oct 28, 2025",
+        "summary": "How sensors and drones are maximizing crop yields while minimizing resource usage.",
+        "content": "<p>Precision agriculture is feeding the world. By using soil sensors and autonomous drones, farmers can target specific areas that need water or nutrients, reducing waste by up to 40%.</p>",
+        "image": "assets/automation.png"
+    },
+    {
+        "id": "digital-twins-revolution",
+        "title": "The Rise of Digital Twins",
+        "date": "Oct 15, 2025",
+        "summary": "Simulating the physical world to optimize performance and predict failures before they happen.",
+        "content": "<p>A digital twin is a virtual replica of a physical object or system. From jet engines to entire factories, digital twins allow engineers to test scenarios and predict maintenance needs with unprecedented accuracy.</p><h3>Predictive Maintenance</h3><p>By analyzing data from the digital twin, companies can identify potential failures weeks before they occur, saving millions in downtime.</p>",
+        "image": "assets/analytics.png"
+    },
+    {
+        "id": "sustainable-iot",
+        "title": "Sustainable IoT: Green Tech",
+        "date": "Sep 30, 2025",
+        "summary": "How IoT is driving energy efficiency and reducing carbon footprints across industries.",
+        "content": "<p>Sustainability is the challenge of our time. IoT plays a crucial role by optimizing energy consumption in buildings, reducing waste in supply chains, and enabling smart grids that integrate renewable energy sources.</p>",
+        "image": "assets/hero.png"
+    }
+]

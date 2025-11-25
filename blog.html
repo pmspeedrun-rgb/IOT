@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Aether IoT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="cursor-glow"></div>
+
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">Aether<span class="highlight">IoT</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#solutions">Solutions</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="index.html#contact" class="btn-primary">Get Started</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" style="height: 60vh; min-height: 400px;">
+            <div class="hero-bg">
+                <div class="overlay"
+                    style="background: linear-gradient(to bottom, rgba(5, 5, 16, 0.8), var(--bg-color));"></div>
+            </div>
+            <div class="container hero-content" style="text-align: center; margin: 0 auto;">
+                <h1 class="fade-in-up">Latest <span class="gradient-text">Insights</span></h1>
+                <p class="fade-in-up delay-1">News, trends, and technology updates from the world of IoT.</p>
+            </div>
+        </section>
+
+        <section class="blog-list">
+            <div class="container">
+                <div id="blog-grid" class="feature-grid">
+                    <!-- Blog posts will be injected here by JS -->
+                    <div class="glass" style="text-align: center; grid-column: 1/-1;">
+                        Loading articles...
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Aether<span class="highlight">IoT</span></a>
+                <p>&copy; 2025 Aether IoT. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Support</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
